@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Ahmed",
+    "department": "Computer Science",
+    "email": "sarah@university.edu",
+    "courses": [
+      { "code": "CS101", "name": "Intro to Programming", "grade": "A" },
+      { "code": "CS205", "name": "Web Development", "grade": "B+" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Omar Khalid",
+    "department": "Business Administration",
+    "email": "omar@university.edu",
+    "courses": [
+      { "code": "BA201", "name": "Accounting Principles", "grade": "A-" },
+      { "code": "BA302", "name": "Marketing Strategies", "grade": "C" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Layla Muhammed",
+    "department": "Information Systems",
+    "email": "layla@university.edu",
+    "courses": [
+      { "code": "IS101", "name": "Database Concepts", "grade": "A" },
+      { "code": "IS303", "name": "System Analaytics", "grade": "B" }
+    ]
+  }
+]
